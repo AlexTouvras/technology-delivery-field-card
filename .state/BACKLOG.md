@@ -18,6 +18,7 @@
 - [x] 2026-10 monthly judgment (no picker/job change; stamp `Next: November`)
 - [x] 2026-11 monthly judgment (no picker/job change; stamp `Next: December`)
 - [x] 2026-12 monthly judgment (no picker/job change; stamp `Next: January`)
+- [x] 2027-01 monthly judgment (no picker/job change; stamp `Next: February`)
 
 ## Later
 

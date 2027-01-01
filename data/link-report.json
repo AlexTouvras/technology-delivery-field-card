@@ -1,17 +1,17 @@
 {
-  "checkedAt": "2026-12-01T14:04:38.472Z",
+  "checkedAt": "2027-01-01T14:02:10.457Z",
   "total": 15,
-  "failed": 0,
+  "failed": 2,
   "results": [
     {
       "url": "https://alextouvras.com",
-      "ok": true,
-      "status": 200
+      "ok": false,
+      "status": 402
     },
     {
       "url": "https://alextouvras.com/delivery-field-card/",
-      "ok": true,
-      "status": 200
+      "ok": false,
+      "status": 402
     },
     {
       "url": "https://developer.hashicorp.com/terraform/intro",

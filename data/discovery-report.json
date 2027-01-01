@@ -1,5 +1,5 @@
 {
-  "discoveredAt": "2026-12-01T14:03:50.944Z",
+  "discoveredAt": "2027-01-01T14:01:38.627Z",
   "summary": {
     "watchlistItems": 18,
     "notOnCard": 7,
@@ -26,7 +26,7 @@
       "kind": "watchlist-not-on-card",
       "name": "OpenTelemetry",
       "reason": "Tracked in watchlist but not present on the public card",
-      "stars": 4407,
+      "stars": 4419,
       "docs": [
         "https://opentelemetry.io/docs/"
       ],
@@ -40,7 +40,7 @@
       "kind": "watchlist-not-on-card",
       "name": "Argo CD",
       "reason": "Tracked in watchlist but not present on the public card",
-      "stars": 24730,
+      "stars": 24943,
       "docs": [
         "https://argo-cd.readthedocs.io/"
       ],
@@ -54,7 +54,7 @@
       "kind": "watchlist-not-on-card",
       "name": "Flux",
       "reason": "Tracked in watchlist but not present on the public card",
-      "stars": 8568,
+      "stars": 8877,
       "docs": [
         "https://fluxcd.io/flux/"
       ],
@@ -92,7 +92,7 @@
       "kind": "watchlist-not-on-card",
       "name": "OpenFeature",
       "reason": "Tracked in watchlist but not present on the public card",
-      "stars": 1302,
+      "stars": 1318,
       "docs": [
         "https://openfeature.dev/docs/reference/intro"
       ],
@@ -106,7 +106,7 @@
       "kind": "github-search-novel",
       "name": "90DaysOfDevOps",
       "reason": "This repository started out as a learning in public project for myself and has now become a structured learning map for many in the community. We have 3 years under our belt covering all things DevOps, including Principles, Processes, Tooling and Use Cases surrounding this vast topic. ",
-      "stars": 30965,
+      "stars": 31055,
       "docs": [
         "https://www.90daysofdevops.com/"
       ],
@@ -120,7 +120,7 @@
       "kind": "github-search-novel",
       "name": "argo-workflows",
       "reason": "Workflow Engine for Kubernetes",
-      "stars": 17132,
+      "stars": 17188,
       "docs": [
         "https://argo-workflows.readthedocs.io/"
       ],
@@ -134,7 +134,7 @@
       "kind": "github-search-novel",
       "name": "Jenkins-Zero-To-Hero",
       "reason": "Install Jenkins, configure Docker as slave, set up cicd, deploy applications to k8s using Argo CD in GitOps way.",
-      "stars": 10161,
+      "stars": 10196,
       "docs": [
         "https://www.youtube.com/@AbhishekVeeramalla"
       ],
@@ -148,7 +148,7 @@
       "kind": "github-search-novel",
       "name": "homelab",
       "reason": "Fully automated self-hosting platform, from empty disks to running services with a single command",
-      "stars": 9752,
+      "stars": 9807,
       "docs": [
         "https://homelab.khuedoan.com"
       ],
@@ -162,7 +162,7 @@
       "kind": "github-search-novel",
       "name": "sealed-secrets",
       "reason": "A Kubernetes controller and tool for one-way encrypted Secrets",
-      "stars": 9366,
+      "stars": 9400,
       "docs": [],
       "repos": [
         "bitnami/sealed-secrets"
@@ -174,7 +174,7 @@
       "kind": "github-search-novel",
       "name": "flux",
       "reason": "Successor: https://github.com/fluxcd/flux2",
-      "stars": 6858,
+      "stars": 6857,
       "docs": [
         "https://fluxcd.io"
       ],
@@ -186,9 +186,21 @@
     },
     {
       "kind": "github-search-novel",
+      "name": "Clouds-Against-Humanity",
+      "reason": "Learn cloud security by building it! An open-source homelab teaching Zero Trust, DevSecOps, IaC, and cloud architecture from the ground up.",
+      "stars": 6451,
+      "docs": [],
+      "repos": [
+        "ChiefGyk3D/Clouds-Against-Humanity"
+      ],
+      "htmlUrl": "https://github.com/ChiefGyk3D/Clouds-Against-Humanity",
+      "priority": "high"
+    },
+    {
+      "kind": "github-search-novel",
       "name": "devtron",
       "reason": "The only Kubernetes dashboard you need",
-      "stars": 5647,
+      "stars": 5665,
       "docs": [
         "https://devtron.ai"
       ],
@@ -200,9 +212,21 @@
     },
     {
       "kind": "github-search-novel",
+      "name": "gaia",
+      "reason": "Build powerful pipelines in any programming language.",
+      "stars": 5206,
+      "docs": [],
+      "repos": [
+        "gaia-pipeline/gaia"
+      ],
+      "htmlUrl": "https://github.com/gaia-pipeline/gaia",
+      "priority": "high"
+    },
+    {
+      "kind": "github-search-novel",
       "name": "terrascan",
       "reason": "Detect compliance and security violations across Infrastructure as Code to mitigate risk before provisioning cloud native infrastructure.",
-      "stars": 5211,
+      "stars": 5203,
       "docs": [
         "https://runterrascan.io"
       ],
@@ -214,21 +238,9 @@
     },
     {
       "kind": "github-search-novel",
-      "name": "gaia",
-      "reason": "Build powerful pipelines in any programming language.",
-      "stars": 5208,
-      "docs": [],
-      "repos": [
-        "gaia-pipeline/gaia"
-      ],
-      "htmlUrl": "https://github.com/gaia-pipeline/gaia",
-      "priority": "high"
-    },
-    {
-      "kind": "github-search-novel",
       "name": "digger",
       "reason": "Digger is an open source IaC orchestration tool. Digger allows you to run IaC in your existing CI pipeline ⚡️  ",
-      "stars": 5087,
+      "stars": 5130,
       "docs": [
         "https://digger.dev"
       ],
@@ -242,7 +254,7 @@
       "kind": "github-search-novel",
       "name": "werf",
       "reason": "A solution for implementing efficient and consistent software delivery to Kubernetes facilitating best practices.",
-      "stars": 4738,
+      "stars": 4737,
       "docs": [
         "https://werf.io"
       ],
@@ -251,62 +263,48 @@
       ],
       "htmlUrl": "https://github.com/werf/werf",
       "priority": "high"
-    },
-    {
-      "kind": "github-search-novel",
-      "name": "jx",
-      "reason": "Jenkins X provides automated CI+CD for Kubernetes with Preview Environments on Pull Requests using Cloud Native pipelines from Tekton",
-      "stars": 4693,
-      "docs": [
-        "https://jenkins-x.io/"
-      ],
-      "repos": [
-        "jenkins-x/jx"
-      ],
-      "htmlUrl": "https://github.com/jenkins-x/jx",
-      "priority": "high"
     }
   ],
   "freshReleases": [
     {
-      "name": "Terraform",
+      "name": "GitHub Actions",
       "onCard": true,
       "release": {
-        "tag": "v1.17.2",
-        "publishedAt": "2026-11-11T11:56:51Z",
-        "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.2"
+        "tag": "v2.339.1",
+        "publishedAt": "2026-12-16T14:41:58Z",
+        "url": "https://github.com/actions/runner/releases/tag/v2.339.1"
       },
-      "daysSinceRelease": 20
+      "daysSinceRelease": 15
+    },
+    {
+      "name": "Bicep",
+      "onCard": true,
+      "release": {
+        "tag": "v0.50.24",
+        "publishedAt": "2026-12-15T20:17:23Z",
+        "url": "https://github.com/Azure/bicep/releases/tag/v0.50.24"
+      },
+      "daysSinceRelease": 16
     },
     {
       "name": "OpenTelemetry",
       "onCard": false,
       "release": {
-        "tag": "v1.63.0",
-        "publishedAt": "2026-11-23T17:25:21Z",
-        "url": "https://github.com/open-telemetry/opentelemetry-specification/releases/tag/v1.63.0"
+        "tag": "v1.64.0",
+        "publishedAt": "2026-12-18T00:38:19Z",
+        "url": "https://github.com/open-telemetry/opentelemetry-specification/releases/tag/v1.64.0"
       },
-      "daysSinceRelease": 7
+      "daysSinceRelease": 14
     },
     {
       "name": "Argo CD",
       "onCard": false,
       "release": {
-        "tag": "v3.6.3",
-        "publishedAt": "2026-11-24T16:53:09Z",
-        "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.3"
+        "tag": "v3.6.7",
+        "publishedAt": "2026-12-15T17:59:32Z",
+        "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.7"
       },
-      "daysSinceRelease": 6
-    },
-    {
-      "name": "Flux",
-      "onCard": false,
-      "release": {
-        "tag": "v2.10.1",
-        "publishedAt": "2026-11-20T13:08:41Z",
-        "url": "https://github.com/fluxcd/flux2/releases/tag/v2.10.1"
-      },
-      "daysSinceRelease": 11
+      "daysSinceRelease": 16
     }
   ],
   "watchlistStatus": [
@@ -332,30 +330,30 @@
       "repos": [
         {
           "fullName": "actions/runner",
-          "stars": 6433,
-          "forks": 1516,
-          "pushedAt": "2026-12-01T10:51:16Z",
+          "stars": 6499,
+          "forks": 1536,
+          "pushedAt": "2026-12-30T04:53:35Z",
           "description": "The Runner for GitHub Actions :rocket:",
           "homepage": "https://github.com/features/actions",
           "topics": [],
           "archived": false,
           "latestRelease": {
-            "tag": "v2.338.2",
-            "publishedAt": "2026-10-26T14:45:12Z",
-            "url": "https://github.com/actions/runner/releases/tag/v2.338.2"
+            "tag": "v2.339.1",
+            "publishedAt": "2026-12-16T14:41:58Z",
+            "url": "https://github.com/actions/runner/releases/tag/v2.339.1"
           },
-          "daysSincePush": 0,
-          "daysSinceRelease": 35
+          "daysSincePush": 2,
+          "daysSinceRelease": 15
         }
       ],
       "signal": {
-        "stars": 6433,
-        "daysSincePush": 0,
-        "daysSinceRelease": 35,
+        "stars": 6499,
+        "daysSincePush": 2,
+        "daysSinceRelease": 15,
         "latestRelease": {
-          "tag": "v2.338.2",
-          "publishedAt": "2026-10-26T14:45:12Z",
-          "url": "https://github.com/actions/runner/releases/tag/v2.338.2"
+          "tag": "v2.339.1",
+          "publishedAt": "2026-12-16T14:41:58Z",
+          "url": "https://github.com/actions/runner/releases/tag/v2.339.1"
         }
       }
     },
@@ -381,9 +379,9 @@
       "repos": [
         {
           "fullName": "microsoft/FeatureManagement-Dotnet",
-          "stars": 1184,
-          "forks": 129,
-          "pushedAt": "2026-11-30T20:53:58Z",
+          "stars": 1187,
+          "forks": 128,
+          "pushedAt": "2026-12-22T22:55:49Z",
           "description": "Microsoft.FeatureManagement provides standardized APIs for enabling feature flags within applications. Utilize this library to secure a consistent experience when developing applications that use patterns such as beta access, rollout, dark deployments, and more.",
           "homepage": null,
           "topics": [],
@@ -393,14 +391,14 @@
             "publishedAt": "2026-09-24T05:38:29Z",
             "url": "https://github.com/microsoft/FeatureManagement-Dotnet/releases/tag/4.8.0"
           },
-          "daysSincePush": 0,
-          "daysSinceRelease": 68
+          "daysSincePush": 9,
+          "daysSinceRelease": 99
         }
       ],
       "signal": {
-        "stars": 1184,
-        "daysSincePush": 0,
-        "daysSinceRelease": 68,
+        "stars": 1187,
+        "daysSincePush": 9,
+        "daysSinceRelease": 99,
         "latestRelease": {
           "tag": "4.8.0",
           "publishedAt": "2026-09-24T05:38:29Z",
@@ -419,9 +417,9 @@
       "repos": [
         {
           "fullName": "Azure/bicep",
-          "stars": 3666,
-          "forks": 832,
-          "pushedAt": "2026-12-01T09:23:46Z",
+          "stars": 3670,
+          "forks": 843,
+          "pushedAt": "2027-01-01T09:10:34Z",
           "description": "Bicep is a declarative language for describing and deploying Azure resources",
           "homepage": "",
           "topics": [
@@ -431,22 +429,22 @@
           ],
           "archived": false,
           "latestRelease": {
-            "tag": "v0.49.2",
-            "publishedAt": "2026-11-06T19:41:01Z",
-            "url": "https://github.com/Azure/bicep/releases/tag/v0.49.2"
+            "tag": "v0.50.24",
+            "publishedAt": "2026-12-15T20:17:23Z",
+            "url": "https://github.com/Azure/bicep/releases/tag/v0.50.24"
           },
           "daysSincePush": 0,
-          "daysSinceRelease": 24
+          "daysSinceRelease": 16
         }
       ],
       "signal": {
-        "stars": 3666,
+        "stars": 3670,
         "daysSincePush": 0,
-        "daysSinceRelease": 24,
+        "daysSinceRelease": 16,
         "latestRelease": {
-          "tag": "v0.49.2",
-          "publishedAt": "2026-11-06T19:41:01Z",
-          "url": "https://github.com/Azure/bicep/releases/tag/v0.49.2"
+          "tag": "v0.50.24",
+          "publishedAt": "2026-12-15T20:17:23Z",
+          "url": "https://github.com/Azure/bicep/releases/tag/v0.50.24"
         }
       }
     },
@@ -461,9 +459,9 @@
       "repos": [
         {
           "fullName": "hashicorp/terraform",
-          "stars": 50426,
-          "forks": 10600,
-          "pushedAt": "2026-12-01T12:05:17Z",
+          "stars": 50724,
+          "forks": 10616,
+          "pushedAt": "2026-12-30T00:05:24Z",
           "description": "Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.",
           "homepage": "http://developer.hashicorp.com/terraform",
           "topics": [
@@ -475,22 +473,22 @@
           ],
           "archived": false,
           "latestRelease": {
-            "tag": "v1.17.2",
-            "publishedAt": "2026-11-11T11:56:51Z",
-            "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.2"
+            "tag": "v1.17.3",
+            "publishedAt": "2026-12-02T13:43:10Z",
+            "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.3"
           },
-          "daysSincePush": 0,
-          "daysSinceRelease": 20
+          "daysSincePush": 2,
+          "daysSinceRelease": 30
         }
       ],
       "signal": {
-        "stars": 50426,
-        "daysSincePush": 0,
-        "daysSinceRelease": 20,
+        "stars": 50724,
+        "daysSincePush": 2,
+        "daysSinceRelease": 30,
         "latestRelease": {
-          "tag": "v1.17.2",
-          "publishedAt": "2026-11-11T11:56:51Z",
-          "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.2"
+          "tag": "v1.17.3",
+          "publishedAt": "2026-12-02T13:43:10Z",
+          "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.3"
         }
       }
     },
@@ -554,9 +552,9 @@
       "repos": [
         {
           "fullName": "open-telemetry/opentelemetry-specification",
-          "stars": 4407,
+          "stars": 4419,
           "forks": 1018,
-          "pushedAt": "2026-12-01T02:41:44Z",
+          "pushedAt": "2027-01-01T03:21:10Z",
           "description": "Specifications for OpenTelemetry",
           "homepage": "https://opentelemetry.io",
           "topics": [
@@ -564,22 +562,22 @@
           ],
           "archived": false,
           "latestRelease": {
-            "tag": "v1.63.0",
-            "publishedAt": "2026-11-23T17:25:21Z",
-            "url": "https://github.com/open-telemetry/opentelemetry-specification/releases/tag/v1.63.0"
+            "tag": "v1.64.0",
+            "publishedAt": "2026-12-18T00:38:19Z",
+            "url": "https://github.com/open-telemetry/opentelemetry-specification/releases/tag/v1.64.0"
           },
           "daysSincePush": 0,
-          "daysSinceRelease": 7
+          "daysSinceRelease": 14
         }
       ],
       "signal": {
-        "stars": 4407,
+        "stars": 4419,
         "daysSincePush": 0,
-        "daysSinceRelease": 7,
+        "daysSinceRelease": 14,
         "latestRelease": {
-          "tag": "v1.63.0",
-          "publishedAt": "2026-11-23T17:25:21Z",
-          "url": "https://github.com/open-telemetry/opentelemetry-specification/releases/tag/v1.63.0"
+          "tag": "v1.64.0",
+          "publishedAt": "2026-12-18T00:38:19Z",
+          "url": "https://github.com/open-telemetry/opentelemetry-specification/releases/tag/v1.64.0"
         }
       }
     },
@@ -594,9 +592,9 @@
       "repos": [
         {
           "fullName": "argoproj/argo-cd",
-          "stars": 24730,
-          "forks": 8134,
-          "pushedAt": "2026-12-01T13:30:31Z",
+          "stars": 24943,
+          "forks": 8198,
+          "pushedAt": "2027-01-01T11:11:34Z",
           "description": "Declarative Continuous Deployment for Kubernetes",
           "homepage": "https://argo-cd.readthedocs.io",
           "topics": [
@@ -619,22 +617,22 @@
           ],
           "archived": false,
           "latestRelease": {
-            "tag": "v3.6.3",
-            "publishedAt": "2026-11-24T16:53:09Z",
-            "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.3"
+            "tag": "v3.6.7",
+            "publishedAt": "2026-12-15T17:59:32Z",
+            "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.7"
           },
           "daysSincePush": 0,
-          "daysSinceRelease": 6
+          "daysSinceRelease": 16
         }
       ],
       "signal": {
-        "stars": 24730,
+        "stars": 24943,
         "daysSincePush": 0,
-        "daysSinceRelease": 6,
+        "daysSinceRelease": 16,
         "latestRelease": {
-          "tag": "v3.6.3",
-          "publishedAt": "2026-11-24T16:53:09Z",
-          "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.3"
+          "tag": "v3.6.7",
+          "publishedAt": "2026-12-15T17:59:32Z",
+          "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.7"
         }
       }
     },
@@ -649,9 +647,9 @@
       "repos": [
         {
           "fullName": "fluxcd/flux2",
-          "stars": 8568,
-          "forks": 833,
-          "pushedAt": "2026-12-01T00:56:13Z",
+          "stars": 8877,
+          "forks": 860,
+          "pushedAt": "2027-01-01T00:58:57Z",
           "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
           "homepage": "https://fluxcd.io",
           "topics": [
@@ -664,22 +662,22 @@
           ],
           "archived": false,
           "latestRelease": {
-            "tag": "v2.10.1",
-            "publishedAt": "2026-11-20T13:08:41Z",
-            "url": "https://github.com/fluxcd/flux2/releases/tag/v2.10.1"
+            "tag": "v2.10.2",
+            "publishedAt": "2026-12-10T13:36:14Z",
+            "url": "https://github.com/fluxcd/flux2/releases/tag/v2.10.2"
           },
           "daysSincePush": 0,
-          "daysSinceRelease": 11
+          "daysSinceRelease": 22
         }
       ],
       "signal": {
-        "stars": 8568,
+        "stars": 8877,
         "daysSincePush": 0,
-        "daysSinceRelease": 11,
+        "daysSinceRelease": 22,
         "latestRelease": {
-          "tag": "v2.10.1",
-          "publishedAt": "2026-11-20T13:08:41Z",
-          "url": "https://github.com/fluxcd/flux2/releases/tag/v2.10.1"
+          "tag": "v2.10.2",
+          "publishedAt": "2026-12-10T13:36:14Z",
+          "url": "https://github.com/fluxcd/flux2/releases/tag/v2.10.2"
         }
       }
     },
@@ -716,7 +714,7 @@
       "repos": [
         {
           "fullName": "dora-team/fourkeys",
-          "stars": 2234,
+          "stars": 2230,
           "forks": 606,
           "pushedAt": "2024-01-23T16:12:12Z",
           "description": "Platform for monitoring the four key software delivery metrics of software delivery",
@@ -731,14 +729,14 @@
             "publishedAt": "2023-05-04T00:46:35Z",
             "url": "https://github.com/dora-team/fourkeys/releases/tag/v1.0.2"
           },
-          "daysSincePush": 1042,
-          "daysSinceRelease": 1307
+          "daysSincePush": 1073,
+          "daysSinceRelease": 1338
         }
       ],
       "signal": {
-        "stars": 2234,
-        "daysSincePush": 1042,
-        "daysSinceRelease": 1307,
+        "stars": 2230,
+        "daysSincePush": 1073,
+        "daysSinceRelease": 1338,
         "latestRelease": {
           "tag": "v1.0.2",
           "publishedAt": "2023-05-04T00:46:35Z",
@@ -768,9 +766,9 @@
       "repos": [
         {
           "fullName": "open-feature/spec",
-          "stars": 1302,
-          "forks": 67,
-          "pushedAt": "2026-11-30T23:07:38Z",
+          "stars": 1318,
+          "forks": 68,
+          "pushedAt": "2026-12-31T23:06:13Z",
           "description": "OpenFeature specification",
           "homepage": "https://openfeature.dev",
           "topics": [
@@ -785,13 +783,13 @@
             "url": "https://github.com/open-feature/spec/releases/tag/specification/assets/provider-tck/v0.1.0"
           },
           "daysSincePush": 0,
-          "daysSinceRelease": 45
+          "daysSinceRelease": 76
         }
       ],
       "signal": {
-        "stars": 1302,
+        "stars": 1318,
         "daysSincePush": 0,
-        "daysSinceRelease": 45,
+        "daysSinceRelease": 76,
         "latestRelease": {
           "tag": "specification/assets/provider-tck/v0.1.0",
           "publishedAt": "2026-10-16T15:11:30Z",
@@ -807,11 +805,11 @@
       "top": [
         {
           "fullName": "microsoft/FeatureManagement-Dotnet",
-          "stars": 1184
+          "stars": 1187
         },
         {
           "fullName": "featurevisor/featurevisor",
-          "stars": 816
+          "stars": 820
         }
       ]
     },
@@ -821,11 +819,11 @@
       "top": [
         {
           "fullName": "mlrun/mlrun",
-          "stars": 1704
+          "stars": 1714
         },
         {
           "fullName": "SAP/jenkins-library",
-          "stars": 821
+          "stars": 823
         },
         {
           "fullName": "flosell/lambdacd",
@@ -839,23 +837,23 @@
       "top": [
         {
           "fullName": "MichaelCade/90DaysOfDevOps",
-          "stars": 30965
-        },
-        {
-          "fullName": "tenable/terrascan",
-          "stars": 5211
-        },
-        {
-          "fullName": "diggerhq/digger",
-          "stars": 5087
+          "stars": 31055
         },
         {
           "fullName": "ChiefGyk3D/Clouds-Against-Humanity",
-          "stars": 4535
+          "stars": 6451
+        },
+        {
+          "fullName": "tenable/terrascan",
+          "stars": 5203
+        },
+        {
+          "fullName": "diggerhq/digger",
+          "stars": 5130
         },
         {
           "fullName": "gofireflyio/aiac",
-          "stars": 3781
+          "stars": 3786
         }
       ]
     },
@@ -865,23 +863,23 @@
       "top": [
         {
           "fullName": "openfaas/faas",
-          "stars": 26272
+          "stars": 26288
         },
         {
           "fullName": "argoproj/argo-cd",
-          "stars": 24730
+          "stars": 24943
         },
         {
           "fullName": "argoproj/argo-workflows",
-          "stars": 17132
+          "stars": 17188
         },
         {
           "fullName": "meshery/meshery",
-          "stars": 12389
+          "stars": 12836
         },
         {
           "fullName": "iam-veeramalla/Jenkins-Zero-To-Hero",
-          "stars": 10161
+          "stars": 10196
         }
       ]
     },
